@@ -1,0 +1,1075 @@
+/* 1. General Styles - تنسيقات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #fdfaf5; /* لون كريمي فاتح للقهوة */
+    color: #4e342e; /* بني غامق للخطوط */
+    line-height: 1.6;
+}
+
+/* 2. Header & Navigation (Applied Flexbox - مطلوب درجتين) */
+header {
+    background-color: #3e2723;
+    color: #fff;
+    padding: 1rem 5%;
+    display: flex;             /* تفعيل Flexbox */
+    justify-content: space-between; /* توزيع اللوجو والقائمة */
+    align-items: center;       /* محاذاة عمودية */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;             /* استخدام Flexbox للقائمة */
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #d7ccc8;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fff;
+}
+
+/* 3. Hero Section (The Background Image - تعديل الـ JPG هنا) */
+#home {
+    height: 80vh;
+    /* تم تغيير الامتداد إلى jpg كما طلبت */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/bg.jpg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    display: flex;             /* استخدام Flexbox لتوسيط النص */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-text h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    padding: 12px 30px;
+    background-color: #795548;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #5d4037;
+}
+
+/* 4. Aside Section (Layout Requirement - مطلوب للتنظيم) */
+aside {
+    background-color: #efebe9;
+    padding: 20px;
+    margin: 30px 5%;
+    border-radius: 10px;
+    border-left: 8px solid #795548;
+}
+
+/* 5. Footer & Social Icons (Font Awesome Requirement) */
+footer {
+    background-color: #261611;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.social-icons {
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #d7ccc8;
+}
+
+/* 6. Form Styling (Required for Register Page) */
+.form-container {
+    max-width: 450px;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #3e2723;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #795548;
+}
+
+.form-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #3e2723;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+/* تنسيقات خاصة بصفحة About */
+.about-main {
+    background-color: #f5f2ed; /* لون الخلفية الكريمي الهادئ */
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.about-container {
+    max-width: 800px;
+    text-align: left; /* محاذاة لليسار كما في الصورة */
+}
+
+.about-title {
+    font-size: 3.5rem;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+/* تلوين كلمة Coffee بخلفية بنية كما في الصورة */
+.highlight-box {
+    background-color: #b38b59;
+    color: white;
+    padding: 0 15px;
+    display: inline-block;
+}
+
+.about-subtitle {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* تنسيق الزر الاحترافي */
+.learn-more-btn {
+    background-color: #262626;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.learn-more-btn:hover {
+    background-color: #b38b59;
+}
+/* تنسيقات صفحة المنيو */
+.menu-page {
+    background-color: #121212; /* خلفية غامقة مثل الصورة */
+    color: #fff;
+}
+
+.menu-container {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.menu-header h2 {
+    font-size: 2.5rem;
+    color: #d4a373;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.menu-categories {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.menu-categories li {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    color: #888;
+    transition: 0.3s;
+}
+
+.menu-categories li.active, .menu-categories li:hover {
+    color: #d4a373;
+    border-bottom: 1px solid #d4a373;
+}
+
+
+
+/* خاصية التمرير الأفقي باستخدام Flexbox */
+.menu-slider {
+    display: flex;             /* مطلوب لتنظيم العناصر بجانب بعضها */
+    overflow-x: auto;          /* تفعيل التمرير الأفقي */
+    gap: 20px;
+    padding: 20px 0;
+    scrollbar-width: none;     /* إخفاء شريط التمرير للمظهر الجمالي */
+}
+
+.menu-slider::-webkit-scrollbar {
+    display: none;             /* إخفاء شريط التمرير في متصفحات Chrome */
+}
+
+.menu-item {
+    min-width: 250px;          /* عرض كل عنصر لضمان ظهور 4 صور */
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    transition: 0.4s;
+}
+
+.menu-item:hover {
+    border-color: #d4a373;
+    transform: translateY(-10px);
+}
+
+.menu-item img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.menu-item h4 {
+    color: #d4a373;
+    margin-bottom: 10px;
+}
+/* تنسيق خلفية صفحة المنيو */
+.menu-page {
+    /* إضافة صورة الخلفية */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('../images/b.jpg.jpg');
+    
+    /* جعل الصورة تغطي كامل الصفحة */
+    background-size: cover;
+    
+    /* جعل الصورة ثابتة عند التمرير */
+    background-attachment: fixed;
+    
+    /* توسيط الصورة */
+    background-position: center;
+    
+    color: #fff;
+    min-height: 100vh;
+}
+.menu-page {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('../images/new.jpg') no-repeat center center/cover; /* يمكنك وضع صورة خلفية هنا */
+    min-height: 100vh;
+}
+
+
+
+/* تنسيق قسم المنيو الجديد */
+.menu-display {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #3306069c; /* خلفية داكنة جداً للفخامة */
+    color: #fff;
+}
+
+.brand-subtitle {
+    color: #d4a373;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+.brand-title {
+    font-size: 2.5rem;
+    color: #f5f2ed;
+    margin: 10px 0 30px;
+    letter-spacing: 2px;
+}
+
+.categories-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-bottom: 50px;
+}
+
+.categories-tabs li {
+    font-size: 0.75rem;
+    color: #888;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding-bottom: 5px;
+}
+
+.categories-tabs li.active {
+    color: #d4a373;
+    border-bottom: 2px solid #d4a373;
+}
+
+/* توزيع العناصر باستخدام Flexbox (مطلوب للدرجة) */
+.items-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu-card {
+    border: 1px solid #be9062; /* إطار ذهبي نحيف */
+    border-radius: 20px;
+    padding: 30px 15px;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.02);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    background: rgba(212, 163, 115, 0.1);
+    transform: translateY(-5px);
+}
+
+/* جعل الصور دائرية تماماً مثل التصميم */
+.img-container {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #d4a373; /* إطار دائري ذهبي */
+    padding: 5px;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.menu-card h4 {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.price {
+    color: #d4a373;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+
+
+
+
+/* تنسيق صفحة المنيو بالنمط الذهبي */
+.menu-display {
+    background-color: rgb(20, 13, 1); /* خلفية سوداء عميقة للفخامة */
+    padding: 80px 5%;
+    text-align: center;
+    border-radius: 70px;
+}
+
+.brand-title {
+    color: #c9a050; /* لون ذهبي */
+    font-size: 2.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 10px rgba(201, 160, 80, 0.3);
+}
+
+.categories-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin-bottom: 60px;
+}
+
+.categories-tabs li {
+    color: #888;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.categories-tabs li.active {
+    color: #c9a050;
+    border-bottom: 1px solid #c9a050;
+    padding-bottom: 5px;
+}
+
+/* شبكة المنتجات باستخدام Flexbox */
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.coffee-card {
+    background: linear-gradient(145deg, #1a1a1a, #0a0a0a); /* تدرج داكن للكرت */
+    border: 1.5px solid #be9062; /* الإطار الذهبي */
+    border-radius: 20px;
+    padding: 40px 20px;
+    width: 220px;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.coffee-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(201, 160, 80, 0.2);
+}
+
+/* الإطار الدائري للصورة */
+.circular-frame {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    padding: 5px;
+    border: 2px solid #c9a050; /* الإطار الدائري الذهبي */
+    overflow: hidden;
+    background: #000;
+}
+
+.circular-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+
+.coffee-card h4 {
+    color: #e0e0e0;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    min-height: 40px;
+}
+
+.item-price {
+    color: #c9a050;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+/* تنسيقات صفحة الجاليري - النمط الطولي */
+
+/* خلفية الصفحة كاملة */
+.gallery-page {
+    background-color: #0d0d0d; /* أسود فخم */
+    margin: 0;
+    padding: 0;
+}
+
+/* حاوية الصور الكبيرة */
+.gallery-vertical-list {
+    display: flex;
+    flex-direction: column; /* يجعل الصور تحت بعضها (صورة في كل صف) */
+    align-items: center;    /* توسيط الصور في منتصف الصفحة */
+    gap: 40px;             /* مسافة بين كل صورة وصورة */
+    padding: 60px 20px;
+}
+
+/* تنسيق الكرت الذي يحوي الصورة */
+.gallery-item {
+    width: 100%;
+    max-width: 600px;      /* عرض الصورة لتبدو كأنها في تطبيق موبايل احترافي */
+    position: relative;    /* مطلوب لترتيب النص فوق الصورة */
+    border-radius: 25px;   /* حواف مستديرة كما في طلبك */
+    overflow: hidden;      /* لإخفاء حواف الصورة الزائدة عن الاستدارة */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7); /* ظل ليعطي عمق */
+    transition: transform 0.3s ease;
+}
+.gallery-page {
+    /* إضافة صورة الخلفية */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('../images/bgg.jpg.jpg');
+    
+    /* جعل الصورة تغطي كامل الصفحة */
+    background-size: cover;
+    
+    /* جعل الصورة ثابتة عند التمرير */
+    background-attachment: fixed;
+    
+    /* توسيط الصورة */
+    background-position: center;
+    
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* تأثير عند تمرير الماوس */
+.gallery-item:hover {
+    transform: scale(1.03); /* تكبير خفيف جداً */
+}
+
+/* تنسيق الصورة نفسها */
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* النص الموجود أسفل كل صورة */
+.img-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8)); /* تدرج أسود لتوضيح النص */
+    color: #d4a373; /* اللون الذهبي */
+    padding: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+
+/* تنسيقات صفحة الجاليري - النمط الطولي */
+
+/* خلفية الصفحة كاملة */
+.gallery-page {
+    background-color: #0d0d0d; /* أسود فخم */
+    margin: 0;
+    padding: 0;
+}
+
+
+/* حاوية الصور الكبيرة */
+.gallery-vertical-list {
+    display: flex;
+    flex-direction: column; /* يجعل الصور تحت بعضها (صورة في كل صف) */
+    align-items: center;    /* توسيط الصور في منتصف الصفحة */
+    gap: 60px;             /* مسافة بين كل صورة وصورة */
+    padding: 60px 20px;
+}
+
+/* تنسيق الكرت الذي يحوي الصورة */
+.gallery-item {
+    width: 100%;
+    max-width: 350px;      /* عرض الصورة لتبدو كأنها في تطبيق موبايل احترافي */
+    position: relative;    /* مطلوب لترتيب النص فوق الصورة */
+    border-radius: 25px;   /* حواف مستديرة كما في طلبك */
+    overflow: hidden;      /* لإخفاء حواف الصورة الزائدة عن الاستدارة */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7); /* ظل ليعطي عمق */
+    transition: transform 0.3s ease;
+}
+
+/* تأثير عند تمرير الماوس */
+.gallery-item:hover {
+    transform: scale(1.03); /* تكبير خفيف جداً */
+}
+
+/* تنسيق الصورة نفسها */
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    display: block;
+    object-fit: cover;
+}
+
+/* النص الموجود أسفل كل صورة */
+.img-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8)); /* تدرج أسود لتوضيح النص */
+    color: #d4a373; /* اللون الذهبي */
+    padding: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: left;
+}
+/* الحاوية الأساسية للصور */
+.images-row-container {
+    display: flex;
+    flex-wrap: wrap;       /* للسماح بالعناصر بالنزول لسطر جديد عند ضيق الشاشة */
+    justify-content: center;
+    gap: 20px;             /* المسافة بين الصور */
+    padding: 20px;
+}
+
+/* تنسيق كل صورة بداخل الحاوية */
+.images-row-container img {
+    width: 30%;            /* تأخذ 30% من العرض لتظهر 3 صور في السطر الواحد في اللابتوب */
+    height: auto;
+    border-radius: 15px;   /* حواف دائرية مثل صورك */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    object-fit: cover;     /* للحفاظ على أبعاد الصورة دون تشويه */
+}
+/* تنسيق الحاوية لتوزيع الصور 3 بجانب بعض */
+.gallery-container {
+    display: grid;
+    /* إنشاء 3 أعمدة متساوية */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; /* المسافة بين الصور */
+    padding: 20px;
+    max-width: 1200px; /* لجعل المعرض في منتصف الصفحة */
+    margin: 0 auto;
+}
+
+/* تنسيق الصور */
+.gallery-item img {
+    width: 100%;
+    height: 250px; /* توحيد الطول لتبدو مرتبة */
+    object-fit: cover; /* لكي لا تتشوه الصورة عند تغيير حجمها */
+    border-radius: 15px; /* الزوايا المنحنية مثل تصميمك */
+}
+
+/* --- هنا السحر: عند فتح الموقع من الجوال --- */
+@media (max-width: 768px) {
+    .gallery-container {
+        /* تتحول من 3 أعمدة إلى عمود واحد فقط */
+        grid-template-columns: 1fr; 
+    }
+    
+    .gallery-item img {
+        height: auto; /* ترك الارتفاع يتناسب مع شاشة الجوال */
+    }
+}
+
+
+/* --- تعديل خاص للهواتف (Media Query) --- */
+@media (max-width: 768px) {
+    .images-row-container {
+        flex-direction: column; /* تحويل الترتيب إلى عمودي */
+        align-items: center;
+    }
+
+    .images-row-container img {
+        width: 90%;             /* جعل الصورة تأخذ عرض الشاشة تقريباً في التلفون */
+        margin-bottom: 15px;
+    }
+}
+
+
+
+/* تنسيقات صفحة Portfolio */
+.portfolio-page {
+    background-color: #0d0d0d;
+    color: #fff;
+    text-align: center;
+}
+
+.portfolio-title {
+    margin: 40px 0;
+    font-size: 2.5rem;
+    color: #d4a373;
+}
+
+/* استخدام Flexbox لتوزيع الصور والسليدر (متطلب رقم 7) */
+.portfolio-flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap; /* لضمان التوافق مع الشاشات الصغيرة */
+}
+.portfolio-page {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('../images/new.jpg') no-repeat center center/cover; /* يمكنك وضع صورة خلفية هنا */
+    min-height: 100vh;
+}
+/* تنسيق الصور الجانبية */
+.side-photo {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 2px solid #d4a373;
+    box-shadow: 0 0 20px rgba(212, 163, 115, 0.3);
+}
+
+.side-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* حاوية السليدر في المنتصف */
+.slider-middle-container {
+    width: 600px; /* يمكنكِ تكبير أو تصغير العرض من هنا */
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid #d4a373;
+}
+
+/* تعديل حجم Wow Slider ليناسب الحاوية */
+#wowslider-container1 {
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+
+
+/* التحكم في حجم السلايدر في المنتصف */
+.slider-middle-container {
+    width: 600px;           /* يمكنكِ تغيير هذا الرقم (مثلاً 500px) لتصغيره أكثر */
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid #d4a373; /* لإضافة إطار ذهبي يشبه لون القهوة */
+}
+
+/* إجبار محرك WOW Slider على الالتزام بحجم الحاوية */
+#wowslider-container1 {
+    width: 100% !important;
+    max-width: 600px !important; /* يجب أن يكون نفس رقم العرض أعلاه */
+}
+
+/* تنسيق الحاوية في صفحة Portfolio */
+.slider-middle-container {
+    width: 600px;           /* تصغير العرض ليتناسب مع المساحة */
+    height: 360px;          /* تحديد الارتفاع */
+    margin: 0 auto;         /* التوسيط */
+    overflow: hidden;
+}
+
+/* إجبار السلايدر على أخذ حجم الحاوية فقط */
+#wowslider-container1 {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* تنسيق صفحة التواصل */
+.contact-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.contact-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-bottom: 4px solid #d4a373; /* لون القهوة */
+}
+
+.info-card i {
+    font-size: 25px;
+    color: #d4a373;
+    margin-bottom: 10px;
+}
+
+.contact-form-container {
+    flex: 1.5;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input, .input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.send-btn {
+    background: #d4a373;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: #bc8a5f;
+}
+/* تنسيق عام لخلفية صفحة التواصل */
+.contact-page {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('../images/new2.jpg') no-repeat center center/cover; /* يمكنك وضع صورة خلفية هنا */
+    min-height: 100vh;
+}
+
+.contact-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* تنسيق بطاقات المعلومات (الجهة اليسرى) */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+
+.info-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s ease;
+    border-left: 5px solid #d4a373; /* لون القهوة الذهبي */
+}
+
+.info-card:hover {
+    transform: translateX(10px);
+}
+
+.info-card i {
+    font-size: 24px;
+    color: #6f4e37; /* بني غامق */
+    background: #fdfaf7;
+    padding: 15px;
+    border-radius: 50%;
+}
+
+/* تنسيق نموذج المراسلة (الجهة اليمنى) */
+.contact-form-container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    flex: 1.2;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.input-group input, .input-group textarea {
+    background: #f9f9f9;
+    border: 2px solid #eee;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.input-group input:focus, .input-group textarea:focus {
+    border-color: #d4a373;
+    background: #fff;
+}
+
+.send-btn {
+    background: #6f4e37;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.contact-page {
+    /* استبدلي coffee-bg.jpg باسم صورتك الموجودة في مجلد images */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('../images/new3.jpg') no-repeat center center fixed;
+    
+    background-size: cover; /* تجعل الصورة تغطي كامل الشاشة */
+    min-height: 100vh;      /* تضمن أن الخلفية تغطي طول الصفحة بالكامل */
+    display: flex;
+    flex-direction: column;
+}
+/* تنسيق حاوية الفورم لتصبح شفافة */
+.contact-form-container {
+    background: rgba(255, 255, 255, 0); /* شفافية بيضاء خفيفة */
+    backdrop-filter: blur(10px);          /* تأثير تغبيش خلف الفورم (Glassmorphism) */
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2); /* إطار خفيف جداً */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    flex: 1.2;
+}
+
+/* جعل خانات الإدخال شفافة أيضاً لتناسب التصميم */
+.input-group input, .input-group textarea {
+    background: rgba(255, 255, 255, 0.1); 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ffffff !important;    /* لجعل النص المكتوب واضحاً */
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    outline:none!important;
+}
+
+/* تغيير لون النص المؤقت (Placeholder) ليصبح واضحاً */
+.input-group input::placeholder, .input-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+ .input-group input:focus, 
+.input-group textarea:focus {
+    background: rgba(255, 255, 255, 0.1) !important;
+    outline: none !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+
+
+/* تنسيق بطاقات المعلومات لتصبح شفافة */
+.info-card {
+    background: rgba(255, 255, 255, 0.1); /* شفافية خفيفة جداً */
+    backdrop-filter: blur(8px);           /* تأثير تغبيش بسيط خلف البطاقة */
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2); /* إطار زجاجي رفيع */
+    border-radius: 15px;
+    padding: 20px;
+    color: white;                         /* جعل النصوص بيضاء لتظهر بوضوح */
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* تأثير عند تمرير الماوس فوق البطاقة */
+.info-card:hover {
+    background: rgba(255, 255, 255, 0.2); /* زيادة الشفافية قليلاً عند اللمس */
+    transform: translateY(-5px);         /* حركة بسيطة للأعلى */
+}
+
+/* تنسيق الأيقونات داخل البطاقات الشفافة */
+.info-card i {
+    font-size: 50px !important;
+    color: #d4a373;                       /* لون ذهبي/قهوة للأيقونة ليبرز */
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.4) !important; /* دائرة شفافة خلف الأيقونة */
+    padding: 15px;
+    border-radius: 50%;
+}
+
+/* التأكد من أن النصوص بداخلها بيضاء */
+.info-card h3 {
+    color: #d4a373;
+    margin-bottom: 5px;
+}
+
+.info-card p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* تنسيق حاوية الأيقونات */
+.form-social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;          /* مسافة أكبر بين الأيقونات */
+    margin-top: 30px;    /* مسافة كافية أسفل زر الإرسال */
+    width: 100%;
+}
+
+/* تنسيق الدائرة حول الأيقونة */
+.form-social-icons a{
+    width: 70px;        /* تكبير حجم الدائرة */
+    height: 70px;       /* تكبير حجم الدائرة */
+    border: 2px solid rgba(255, 255, 255, 0.8); /* إطار أبيض أوضح */
+    border-radius: 50%;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.1) ; /* خلفية خفيفة جداً داخل الدائرة */
+}
+
+/* تنسيق الأيقونة نفسها (الجرافيك) */
+.form-social-icons a i{
+    color: #ffffff;      /* لون أبيض ناصع */
+    font-size: 35px !important;     /* تكبير حجم الأيقونة من الداخل */
+    transition: 0.3s;
+    opacity: 1 !important;
+    line-height: 1 !important;
+    display:inline-block!important;
+}
+
+/* تأثير عند تمرير الماوس */
+.form-social-icons a:hover {
+    background: #ffffff; /* تمتلئ الدائرة باللون الأبيض */
+    transform: translateY(-5px); /* ترتفع قليلاً للأعلى */
+}
+
+.form-social-icons a:hover i {
+    color: #6f4e37;      /* يتغير لون الأيقونة للون القهوة عند الحوم فوقها */
+}
+
+ 
